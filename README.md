@@ -116,6 +116,37 @@ https://www.buymeacoffee.com/MilkDrop2077/<br/>
 
 # History:
 
+★ <ins>25/12/2026 : Version 3.40</ins><br/>
+- Full HDR support with a dedicated control panel.<br/>
+- Faster virtual machine, delivering up to 30% faster performance in equations.<br/>
+- New code compiler: MilkDrop can no longer crash due to preset code errors.<br/>
+- New shader buffers: Common, Buffer A, B, C and D.<br/>
+  Large particle effects, complex simulations, and much more advanced visual effects are now possible!<br/>
+- New .milk3 file format: for presets that use buffers!<br/>
+- New code capabilities: break, asymmetric returns, and support for the new [loop] and [fastopt] directives!<br/>
+- Shadertoy-style syntax is now permitted: see Pavel Dobryakov - MilkDrop2077 - WebGL Fluid (Shadertoy-style GLSL).milk3<br/>
+- Save up to 3 sprites per preset directly in the .milk file (use 'Set sprite' in the Sprites menu).<br/>
+- New 3D waves and shapes with full Z-axis support for the first time: see MilkDrop2077 - MilkDrop 340.milk3<br/>
+- New audio capture code: surround sound support, plus the ability to capture audio directly from specific applications!<br/>
+- New Lyrics and Karaoke Mode, featuring a manual mode where you have to press the ENTER key to reveal each next word!<br/>
+- Advanced Lyrics Editor available! You can save lyrics settings (such as size, color, speed, etc.) per song!<br/>
+- Global speed control: adjust and save individual speed settings for each preset using the Speed trackbar in MilkPanel.<br/>
+- Redesigned menus that are easier to see, navigate, and use. Empty items are now grayed out.<br/>
+- New Search Bar: when using the preset list with the 'L' key, simply type the word you're looking for to find it quickly.<br/>
+- Code syntax highlighting when editing shaders.<br/>
+- New wave thickness option (see Blank Thick.milk).<br/>
+- Choose which buffer the waves are drawn into, allowing them to appear within the visual with the new 'draw into' option.<br/> 
+- Loading custom shapes and waves is now much easier, with a proper list to choose from!<br/>
+- Improved error reporting: see the exact line number of errors in initialization, per-frame, and per-vertex code.<br/>
+- Desktop mode can now be stretched across multiple monitors!<br/>
+- New BPM Detection & Audio Analysis (beat_pulse, beat_phase, beat_bpm, voice...).<br/>
+- New Webcam Capabilities: webcam video can now be used directly inside shaders, allowing for crazy effects,<br/>
+  and MilkDrop can now react to movement (see the Webcam presets!).<br/>
+- New VST3 DAW Plugin (you can get it here: https://ko-fi.com/milkdrop3/shop)<br/>
+- Mew User manual in 5 languages, see the full list of new features there!<br/> 
+- All known bugs fixed!<br/>
+- MD5: BB5E99573A21BD3810EC05020288DBDF<br/><br/>
+
 ★ <ins>26/09/2026 : Version 3.37</ins><br/>
 - Fixed the Audio menu not working!!!<br/>
 - Added auto-reconnection for disconnected devices.<br/> 
